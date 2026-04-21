@@ -13,6 +13,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent } from "@/components/ui/card";
 
@@ -21,7 +22,7 @@ export default function ContactPage() {
     name: "",
     email: "",
     phone: "",
-    subject: "",
+    projectType: "",
     message: "",
   });
   const [loading, setLoading] = useState(false);
@@ -58,7 +59,7 @@ export default function ContactPage() {
           name: "",
           email: "",
           phone: "",
-          subject: "",
+          projectType: "",
           message: "",
         });
       } else {
@@ -282,12 +283,11 @@ export default function ContactPage() {
                         />
                       </Field>
                       <Field>
-                        <Label htmlFor="email">Email Address</Label>
+                        <Label htmlFor="email">Email Address (Optional)</Label>
                         <Input
                           id="email"
                           name="email"
                           type="email"
-                          required
                           value={formData.email}
                           onChange={handleChange}
                           placeholder="your@email.com"
@@ -296,11 +296,12 @@ export default function ContactPage() {
                     </div>
 
                     <Field>
-                      <Label htmlFor="phone">Phone Number (Optional)</Label>
+                      <Label htmlFor="phone">Phone Number</Label>
                       <Input
                         id="phone"
                         name="phone"
                         type="tel"
+                        required
                         value={formData.phone}
                         onChange={handleChange}
                         placeholder="+91 12345 67890"
@@ -308,16 +309,27 @@ export default function ContactPage() {
                     </Field>
 
                     <Field>
-                      <Label htmlFor="subject">Subject</Label>
-                      <Input
-                        id="subject"
-                        name="subject"
-                        type="text"
-                        required
-                        value={formData.subject}
-                        onChange={handleChange}
-                        placeholder="Project inquiry"
-                      />
+                      <Label htmlFor="project-type">Project Type (Optional)</Label>
+                      <Select
+                        value={formData.projectType}
+                        onValueChange={(value) =>
+                          setFormData((prev) => ({
+                            ...prev,
+                            projectType: value,
+                          }))
+                        }
+                      >
+                        <SelectTrigger id="project-type">
+                          <SelectValue placeholder="Select project type" />
+                        </SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="Architecture Design">Architecture Design</SelectItem>
+                          <SelectItem value="Structural Construction">Structural Construction</SelectItem>
+                          <SelectItem value="Interior Design">Interior Design</SelectItem>
+                          <SelectItem value="Solar Management">Solar Management</SelectItem>
+                          <SelectItem value="Property Management">Property Management</SelectItem>
+                        </SelectContent>
+                      </Select>
                     </Field>
 
                     <Field>

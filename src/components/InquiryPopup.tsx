@@ -5,6 +5,7 @@ import { Loader2, Send, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 
 export function InquiryPopup() {
@@ -18,7 +19,7 @@ export function InquiryPopup() {
     name: "",
     email: "",
     phone: "",
-    subject: "",
+    projectType: "",
     message: "",
   });
 
@@ -73,7 +74,7 @@ export function InquiryPopup() {
           name: "",
           email: "",
           phone: "",
-          subject: "",
+          projectType: "",
           message: "",
         });
       } else {
@@ -139,12 +140,11 @@ export function InquiryPopup() {
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="popup-email">Email Address</Label>
+                  <Label htmlFor="popup-email">Email Address (Optional)</Label>
                   <Input
                     id="popup-email"
                     name="email"
                     type="email"
-                    required
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="your@email.com"
@@ -153,11 +153,12 @@ export function InquiryPopup() {
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="popup-phone">Phone Number (Optional)</Label>
+                <Label htmlFor="popup-phone">Phone Number</Label>
                 <Input
                   id="popup-phone"
                   name="phone"
                   type="tel"
+                  required
                   value={formData.phone}
                   onChange={handleChange}
                   placeholder="+91 12345 67890"
@@ -165,16 +166,27 @@ export function InquiryPopup() {
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="popup-subject">Subject</Label>
-                <Input
-                  id="popup-subject"
-                  name="subject"
-                  type="text"
-                  required
-                  value={formData.subject}
-                  onChange={handleChange}
-                  placeholder="Project inquiry"
-                />
+                <Label htmlFor="popup-project-type">Project Type (Optional)</Label>
+                <Select
+                  value={formData.projectType}
+                  onValueChange={(value) =>
+                    setFormData((prev) => ({
+                      ...prev,
+                      projectType: value,
+                    }))
+                  }
+                >
+                  <SelectTrigger id="popup-project-type">
+                    <SelectValue placeholder="Select project type" />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="Architecture Design">Architecture Design</SelectItem>
+                    <SelectItem value="Structural Construction">Structural Construction</SelectItem>
+                    <SelectItem value="Interior Design">Interior Design</SelectItem>
+                    <SelectItem value="Solar Management">Solar Management</SelectItem>
+                    <SelectItem value="Property Management">Property Management</SelectItem>
+                  </SelectContent>
+                </Select>
               </div>
 
               <div className="space-y-2">
