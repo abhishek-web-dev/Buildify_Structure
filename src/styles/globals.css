@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 224 10% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 224 10% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 10% 10%;
+    --primary: 35 91% 55%;
+    --primary-foreground: 35 91% 15%;
+    --secondary: 220 12% 95%;
+    --secondary-foreground: 224 10% 10%;
+    --muted: 220 12% 95%;
+    --muted-foreground: 220 9% 45%;
+    --accent: 220 12% 95%;
+    --accent-foreground: 224 10% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 35 91% 55%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 224 10% 10%;
+    --foreground: 210 40% 98%;
+    --card: 224 10% 12%;
+    --card-foreground: 210 40% 98%;
+    --popover: 224 10% 10%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 35 91% 55%;
+    --primary-foreground: 35 91% 15%;
+    --secondary: 224 10% 15%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 224 10% 15%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 224 10% 15%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 224 10% 20%;
+    --input: 224 10% 20%;
+    --ring: 35 91% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
