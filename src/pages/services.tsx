@@ -11,6 +11,12 @@ import { useRef } from "react";
 const ServicesPage = () => {
   const services = [
     {
+      icon: <Sun className="w-10 h-10 text-primary" />,
+      title: "Solar Installation",
+      description: "Embrace a sustainable future with our expert solar solutions. We design and install efficient solar power systems for residential and commercial properties, reducing costs and environmental impact.",
+      href: "/services/solar-management",
+    },
+    {
       icon: <Building className="w-10 h-10 text-primary" />,
       title: "Architecture Design",
       description: "We provide innovative and sustainable architectural designs, turning your vision into a blueprint for success. Our team focuses on creating spaces that are both beautiful and functional.",
@@ -27,12 +33,6 @@ const ServicesPage = () => {
       title: "Interior Design",
       description: "We transform interiors into personalized, elegant, and functional spaces. From concept to furnishing, we manage every detail to reflect your style and meet your needs.",
       href: "/services/interior-design",
-    },
-    {
-      icon: <Sun className="w-10 h-10 text-primary" />,
-      title: "Solar Management",
-      description: "Embrace a sustainable future with our expert solar solutions. We design and install efficient solar power systems for residential and commercial properties, reducing costs and environmental impact.",
-      href: "/services/solar-management",
     },
     {
       icon: <ShieldCheck className="w-10 h-10 text-primary" />,
@@ -54,7 +54,7 @@ const ServicesPage = () => {
         <title>Our Services - Structure Buildify</title>
         <meta
           name="description"
-          content="Explore the comprehensive services offered by Structure Buildify in Jhansi, from architecture and construction to property and solar management."
+          content="Explore the comprehensive services offered by Structure Buildify in Jhansi, from architecture and construction to property management and solar installation."
         />
       </Head>
       <div className="bg-background text-foreground">

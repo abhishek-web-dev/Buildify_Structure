@@ -323,10 +323,10 @@ export default function ContactPage() {
                           <SelectValue placeholder="Select project type" />
                         </SelectTrigger>
                         <SelectContent>
+                          <SelectItem value="Solar Installation">Solar Installation</SelectItem>
                           <SelectItem value="Architecture Design">Architecture Design</SelectItem>
                           <SelectItem value="Structural Construction">Structural Construction</SelectItem>
                           <SelectItem value="Interior Design">Interior Design</SelectItem>
-                          <SelectItem value="Solar Management">Solar Management</SelectItem>
                           <SelectItem value="Property Management">Property Management</SelectItem>
                         </SelectContent>
                       </Select>

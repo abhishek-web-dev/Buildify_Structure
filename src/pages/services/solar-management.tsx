@@ -103,15 +103,15 @@ const SolarManagementPage = () => {
   return (
     <>
       <Head>
-        <title>Solar Management - Structure Buildify</title>
+        <title>Solar Installation - Structure Buildify</title>
         <meta
           name="description"
-          content="Explore solar management services by Structure Buildify, including solar installation, consultation, performance analysis, subsidy guidance, and maintenance."
+          content="Explore solar installation services by Structure Buildify, including consultation, performance analysis, subsidy guidance, and maintenance."
         />
       </Head>
 
       <div className="bg-background text-foreground overflow-hidden">
-        <section className="relative min-h-[78vh] border-b border-border bg-card">
+        <section className="relative min-h-[82vh] border-b border-border bg-card">
           <div className="absolute inset-0">
             <img
               src={galleryImages[0].src}
@@ -120,9 +120,10 @@ const SolarManagementPage = () => {
             />
             <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/60" />
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.18),transparent_35%)]" />
+            <div className="absolute inset-y-0 right-0 w-1/2 bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.14),transparent_55%)]" />
           </div>
 
-          <div className="container relative z-10 mx-auto flex min-h-[78vh] max-w-7xl items-center px-4 py-20">
+          <div className="container relative z-10 mx-auto flex min-h-[82vh] max-w-7xl items-center px-4 py-20">
             <div className="grid w-full gap-12 lg:grid-cols-[1.08fr_0.92fr] lg:items-center">
               <div>
                 <motion.p
@@ -139,7 +140,7 @@ const SolarManagementPage = () => {
                   transition={{ duration: 0.6, delay: 0.1 }}
                   className="mt-4 max-w-4xl text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl"
                 >
-                  Solar Management
+                  Solar Installation
                 </motion.h1>
                 <motion.p
                   initial={{ opacity: 0, y: 24 }}
@@ -209,20 +210,21 @@ const SolarManagementPage = () => {
                 initial={{ opacity: 0, scale: 0.95, y: 20 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.25 }}
-                className="grid gap-4 sm:grid-cols-2"
+                className="relative grid gap-4 sm:grid-cols-2"
               >
+                <div className="absolute -right-6 -top-6 h-28 w-28 rounded-full bg-primary/15 blur-3xl" />
                 <img
                   src={galleryImages[1].src}
                   alt={galleryImages[1].alt}
-                  className="h-72 w-full rounded-3xl object-cover shadow-2xl sm:h-full"
+                  className="h-72 w-full rounded-[2rem] border border-white/10 object-cover shadow-2xl ring-1 ring-black/5 sm:h-full"
                 />
                 <div className="flex flex-col gap-4">
                   <img
                     src={galleryImages[2].src}
                     alt={galleryImages[2].alt}
-                    className="h-44 w-full rounded-3xl object-cover shadow-2xl"
+                    className="h-44 w-full rounded-[2rem] border border-white/10 object-cover shadow-2xl ring-1 ring-black/5"
                   />
-                  <Card className="border-border/70 bg-background/85 shadow-xl backdrop-blur-sm">
+                  <Card className="border-border/70 bg-background/85 shadow-xl backdrop-blur-md">
                     <CardContent className="p-6">
                       <p className="text-sm font-semibold uppercase tracking-[0.28em] text-primary">
                         Solar Promise
@@ -286,14 +288,14 @@ const SolarManagementPage = () => {
                       transition={{ duration: 0.25 }}
                       src={galleryImages[3].src}
                       alt={galleryImages[3].alt}
-                      className="h-80 w-full rounded-3xl object-cover shadow-xl"
+                      className="h-80 w-full rounded-[2rem] border border-border/60 object-cover shadow-xl"
                     />
                     <motion.img
                       whileHover={{ y: -8 }}
                       transition={{ duration: 0.25 }}
                       src="/blog_01.jpg"
                       alt="Residential property using rooftop solar panels"
-                      className="mt-10 h-80 w-full rounded-3xl object-cover shadow-xl"
+                      className="mt-10 h-80 w-full rounded-[2rem] border border-border/60 object-cover shadow-xl"
                     />
                   </div>
                 </div>

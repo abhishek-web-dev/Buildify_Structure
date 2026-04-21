@@ -4,10 +4,10 @@ import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
 
 export function Footer() {
   const services = [
+    { name: "Solar Installation", href: "/services/solar-management" },
     { name: "Architecture Design", href: "/services/architecture-design" },
     { name: "Structural Construction", href: "/services/structural-construction" },
     { name: "Interior Design", href: "/services/interior-design" },
-    { name: "Solar Management", href: "/services/solar-management" },
     { name: "Property Management", href: "/services/property-management" },
   ];
 

@@ -27,6 +27,13 @@ export default function HomePage() {
 
   const services = [
     {
+      icon: <Sun className="h-8 w-8 text-primary" />,
+      title: "Solar Installation",
+      description:
+        "Reduce electricity costs and contribute to a greener future with our efficient solar installation services.",
+      href: "/services/solar-management",
+    },
+    {
       icon: <Building className="h-8 w-8 text-primary" />,
       title: "Architecture Design",
       description:
@@ -46,13 +53,6 @@ export default function HomePage() {
       description:
         "We create stylish and comfortable interiors tailored to your lifestyle and preferences.",
       href: "/services/interior-design",
-    },
-    {
-      icon: <Sun className="h-8 w-8 text-primary" />,
-      title: "Solar Energy Solutions",
-      description:
-        "Reduce electricity costs and contribute to a greener future with our efficient solar installation services.",
-      href: "/services/solar-management",
     },
     {
       icon: <ShieldCheck className="h-8 w-8 text-primary" />,
